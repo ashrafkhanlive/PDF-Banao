@@ -57,4 +57,4 @@ Build settings (default Vite):
 
 ---
 
-<p align="center">Made with  by <a href="https://ashrfkhanlive">Ayush Raj</a></p>
+<p align="center">Made with  by <a href="https://ashrfkhanlive">Ashraf Khan</a></p>
